@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="css/java.js" />
+    <style type="text/tailwindcss">
+      @utility container {
+        @apply lg:max-w-[80%] mx-auto;
+      }
+       
+      @custom-variant dark (&:where(.dark, .dark *));
+      
+    </style>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="icon" href="imges/download (5).png" type="image/png" />
+    <title>El Project</title>
+  </head>
+  <body class="bg-whit dark:bg-[#171929] min-h-[2000px]">
+    <nav class="fixed z-10 w-full backdrop-blur-sm pb-4 pt-4">
+      <div class="container mt-3 flex items-center justify-between">
+        <img class="w-48 inline dark:hidden" src="imges/download.png" alt="Logo"/>
+        <img class="w-48 hidden dark:inline" src="imges/download (8).png" alt="Logo D">
+
+        <ul class="flex gap-8">
+          <li
+            class="text-gray-800 dark:text-white transition duration-300 hover:text-blue-800 text-base font-medium"
+          >
+            <a href="#">Home</a>
+          </li>
+          <li
+            class="text-gray-800 dark:text-white transition duration-300 hover:text-blue-800 text-base font-medium"
+          >
+            <a href="#">Blogs</a>
+          </li>
+          <li
+            class="text-gray-800 dark:text-white transition duration-300 hover:text-blue-800 text-base font-medium"
+          >
+            <a href="#">Single Post</a>
+          </li>
+          <li
+            class="text-gray-800 dark:text-white transition duration-300 hover:text-blue-800 text-base font-medium"
+          >
+            <a href="#">Pages</a>
+          </li>
+          <li
+            class="text-gray-800 dark:text-white transition duration-300 hover:text-blue-800 text-base font-medium"
+          >
+            <a href="#">Contact</a>
+          </li>
+        </ul>
+        <div class="bg-gray-100 dark:bg-[#242535] w-52 text-[13px] rounded-xl px-2 py-1">
+          <input class="outline-0" type="search" placeholder="Search" />
+          <i class="fa-solid fa-magnifying-glass"></i>
+      </div>
+    
+      <label for="check" class=" bg-gray-100 cursor-pointer relative w-20 h-10 rounded-full transition duration-700">
+        <input  type="checkbox" id="check" class=" sr-only peer ">
+        <span class="w-2/5 h-4/5 bg-black absolute rounded-full lef-1 top-1 peer-checked:bg-white peer-checked:left-12 transition-[left,background-color] duration-700"></span>
+      </label>
+    </nav>
+    <section class="pt-20" id="main">
+      <div
+        class="container max-w-[80%] mx-auto mt-6 flex items-center justify-between relative"
+      >
+        <div class="">
+          <img src="imges/landing-light.585e98dc70c20edfe476.png" alt="Logo" />
+        </div>
+        <div
+          class="Card absolute -bottom-20 left-10 rounded-lg bg-white dark:bg-[#171929] p-6 w-[570px] h-64 shadow"
+        >
+          <h1 class="text-[35px] font-bold pl-2 leading-12 text-gray-900 dark:text-white">
+            The Impact of Technology on the Workplace: How Technology is
+            Changing
+          </h1>
+          <div class="flex end">
+            <img
+              class="w-15 h-15 pt-4 pl-4"
+              src="imges/download (1).png"
+              alt="pfp"
+            />
+            <span
+              class="p-7 text-gray-800 dark:text-gray-500 text-[14px] font-semibold duration-200 hover:text-blue-700"
+              >Jason Alfredo</span
+            >
+            <span class="p-7 text-gray-800  dark:text-gray-500 text-[14px] font-semibold"
+              >October 2025</span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="">
+      <div
+        class="bg-slate-200 dark:bg-[#242535] container max-w-[50%] mx-auto mt-30 flex justify-center rounded-lg mt-36"
+      >
+        <div class="text-center p-2">
+          <h6 class="text-sm text-gray-500 p-[1px]">Advertisement</h6>
+          <h6 class="text-lg font-semibold text-gray-600 p-[1px]">
+            You can place ads
+          </h6>
+          <h6 class="text-sm text-gray-500 p-[1px]">750x100</h6>
+        </div>
+      </div>
+    </section>
+
+    <section class="mt-20 mb-10">
+      <div
+        class="container max-w-[80%] mx-auto mt-3 flex items-center justify-between"
+      >
+        <h3 class="text-2xl font-bold text-gray-900 dark:text-white">Latest Post</h3>
+      </div>
+    </section>
+
+    <div class="container grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+      <div class="border border-gray-200 dark:border-[#242535] rounded-lg p-4 shadow-sm w-full">
+        <!-- <div> -->
+        <img
+          class="w-full pb-6"
+          src="imges/post-01.5d750c2f8f01b7b5774d.png"
+          alt="photo1"
+        />
+        <h6
+          class="bg-gray-100 dark:bg-[#1B1E35] w-20 p-1 rounded-md text-blue-800 text-sm ml-2 mt-2"
+        >
+          Technology
+        </h6>
+        <a
+          href="#"
+          class="pt-3 pl-3 font-semibold block max-w-full text-2xl break-words text-gray-800 dark:text-white duration-200 hover:text-blue-700"
+        >
+          The Impact of Technology on the Workplace: How Technology is Changing
+        </a>
+
+        <div class="flex">
+          <img class="pt-10 w-10" src="imges/download (2).png" alt="pfp2" />
+          <a
+            href="#"
+            class="pt-10 pl-8 text-sm text-gray-400 hover:text-blue-700 block"
+          >
+            Tracey<br />Wilson
+          </a>
+          <h5 class="pt-10 pl-8 text-sm text-gray-400">
+            August 20, <br />
+            2022
+          </h5>
+        </div>
+        <!-- </div> -->
+      </div>
+
+      <div class="border border-gray-200 dark:border-[#242535] rounded-lg p-4 shadow-sm w-full">
+        <!-- <div> -->
+        <img
+          class="w-full pb-6"
+          src="imges/post-02.b64ce1167ee1bcc27f7c.png"
+          alt="photo1"
+        />
+        <h6
+          class="bg-gray-100 dark:bg-[#1B1E35] w-20 p-1 rounded-md text-blue-800 text-sm ml-2 mt-2"
+        >
+          Technology
+        </h6>
+        <a
+          href="#"
+          class="pt-3 pl-3 font-semibold block max-w-full text-2xl break-words text-gray-800 duration-200 dark:text-white hover:text-blue-700"
+        >
+          The Impact of Technology on the Workplace: How Technology is Changing
+        </a>
+
+        <div class="flex">
+          <img class="pt-10 w-10" src="imges/download (3).png" alt="pfp2" />
+          <a
+            href="#"
+            class="pt-10 pl-8 text-sm text-gray-400 hover:text-blue-700 block"
+          >
+            Erin<br />Smith
+          </a>
+          <h5 class="pt-10 pl-8 text-sm text-gray-400">
+            August 20, <br />
+            2022
+          </h5>
+        </div>
+        <!-- </div> -->
+      </div>
+
+      <div class="border border-gray-200 dark:border-[#242535] rounded-lg p-4 shadow-sm w-full">
+        <!-- <div> -->
+        <img
+          class="w-full pb-6"
+          src="imges/post-03.e4521014a4d5e85955a1.png"
+          alt="photo1"
+        />
+        <h6
+          class="bg-gray-100 dark:bg-[#1B1E35] w-20 p-1 rounded-md text-blue-800  text-sm ml-2 mt-2"
+        >
+          Technology
+        </h6>
+        <a
+          href="#"
+          class="pt-3 pl-3 font-semibold block max-w-full text-2xl break-words text-gray-800 duration-200 dark:text-white hover:text-blue-700"
+        >
+          The Impact of Technology on the Workplace: How Technology is Changing
+        </a>
+
+        <div class="flex">
+          <img class="pt-10 w-10" src="imges/download (1).png" alt="pfp2" />
+          <a
+            href="#"
+            class="pt-10 pl-8 text-sm text-gray-400 hover:text-blue-700 block"
+          >
+            Jason<br />Alfredo
+          </a>
+          <h5 class="pt-10 pl-8 text-sm text-gray-400">
+            August 20, <br />
+            2022
+          </h5>
+        </div>
+        <!-- </div> -->
+      </div>
+
+      <div class="border border-gray-200 dark:border-[#242535] rounded-lg p-4 shadow-sm w-full">
+        <!-- <div> -->
+        <img
+          class="w-full pb-6"
+          src="imges/post-04.cc1f5b6ea818ffa02e56.png"
+          alt="photo1"
+        />
+        <h6
+          class="bg-gray-100 dark:bg-[#1B1E35] w-20 p-1 rounded-md text-blue-800 text-sm ml-2 mt-2"
+        >
+          Technology
+        </h6>
+        <a
+          href="#"
+          class="pt-3 pl-3 font-semibold block max-w-full text-2xl break-words text-gray-800 duration-200 dark:text-white hover:text-blue-700"
+        >
+          The Impact of Technology on the Workplace: How Technology is Changing
+        </a>
+
+        <div class="flex">
+          <img class="pt-10 w-10" src="imges/download (3).png" alt="pfp2" />
+          <a
+            href="#"
+            class="pt-10 pl-8 text-sm text-gray-400 hover:text-blue-700 block"
+          >
+            Erin<br />Smith
+          </a>
+          <h5 class="pt-10 pl-8 text-sm text-gray-400">
+            August 20, <br />
+            2022
+          </h5>
+        </div>
+        <!-- </div> -->
+      </div>
+
+      <div class="border border-gray-200 dark:border-[#242535] rounded-lg p-4 shadow-sm w-full">
+        <!-- <div> -->
+        <img
+          class="w-full pb-6"
+          src="imges/post-05.390ec93ed794692fe0fd.png"
+          alt="photo1"
+        />
+        <h6
+          class="bg-gray-100 dark:bg-[#1B1E35] w-20 p-1 rounded-md text-blue-800 text-sm ml-2 mt-2"
+        >
+          Technology
+        </h6>
+        <a
+          href="#"
+          class="pt-3 pl-3 font-semibold block max-w-full text-2xl break-words text-gray-800 duration-200 dark:text-white hover:text-blue-700"
+        >
+          The Impact of Technology on the Workplace: How Technology is Changing
+        </a>
+
+        <div class="flex">
+          <img class="pt-10 w-10" src="imges/download (4).png" alt="pfp2" />
+          <a
+            href="#"
+            class="pt-10 pl-8 text-sm text-gray-400 hover:text-blue-700 block"
+          >
+            Eric<br />Smith
+          </a>
+          <h5 class="pt-10 pl-8 text-sm text-gray-400">
+            August 20, <br />
+            2022
+          </h5>
+        </div>
+        <!-- </div> -->
+      </div>
+
+      <div class="border border-gray-200 dark:border-[#242535] rounded-lg p-4 shadow-sm w-full">
+        <!-- <div> -->
+        <img
+          class="w-full pb-6"
+          src="imges/post-06.8ab56bb5af81e1b3e6c0.png"
+          alt="photo1"
+        />
+        <h6
+          class="bg-gray-100 dark:bg-[#1B1E35] w-20 p-1 rounded-md text-blue-800 text-sm ml-2 mt-2"
+        >
+          Technology
+        </h6>
+        <a
+          href="#"
+          class="pt-3 pl-3 font-semibold block max-w-full text-2xl break-words text-gray-800 duration-200 dark:text-white hover:text-blue-700"
+        >
+          The Impact of Technology on the Workplace: How Technology is Changing
+        </a>
+
+        <div class="flex">
+          <img class="pt-10 w-10" src="imges/download (2).png" alt="pfp2" />
+          <a
+            href="#"
+            class="pt-10 pl-8 text-sm text-gray-400 hover:text-blue-700 block"
+          >
+            Tracey<br />Wilson
+          </a>
+          <h5 class="pt-10 pl-8 text-sm text-gray-400">
+            August 20, <br />
+            2022
+          </h5>
+        </div>
+        <!-- </div> -->
+      </div>
+
+      <div class="border border-gray-200 dark:border-[#242535] rounded-lg p-4 shadow-sm w-full">
+        <!-- <div> -->
+        <img
+          class="w-full pb-6"
+          src="imges/post-07.61277aed39b855c2af74.png"
+          alt="photo1"
+        />
+        <h6
+          class="bg-gray-100 dark:bg-[#1B1E35] w-20 p-1 rounded-md text-blue-800 text-sm ml-2 mt-2"
+        >
+          Technology
+        </h6>
+        <a
+          href="#"
+          class="pt-3 pl-3 font-semibold block max-w-full text-2xl break-words text-gray-800 duration-200 dark:text-white hover:text-blue-700"
+        >
+          The Impact of Technology on the Workplace: How Technology is Changing
+        </a>
+
+        <div class="flex">
+          <img class="pt-10 w-10" src="imges/download (1).png" alt="pfp2" />
+          <a
+            href="#"
+            class="pt-10 pl-8 text-sm text-gray-400 hover:text-blue-700 block"
+          >
+            Tracey<br />Wilson
+          </a>
+          <h5 class="pt-10 pl-8 text-sm text-gray-400">
+            August 20, <br />
+            2022
+          </h5>
+        </div>
+        <!-- </div> -->
+      </div>
+
+      <div class="border border-gray-200 dark:border-[#242535] rounded-lg p-4 shadow-sm w-full">
+        <!-- <div> -->
+        <img
+          class="w-full pb-6"
+          src="imges/post-01.5d750c2f8f01b7b5774d.png"
+          alt="photo1"
+        />
+        <h6
+          class="bg-gray-100 dark:bg-[#1B1E35] w-20 p-1 rounded-md text-blue-800 text-sm ml-2 mt-2"
+        >
+          Technology
+        </h6>
+        <a
+          href="#"
+          class="pt-3 pl-3 font-semibold block max-w-full text-2xl break-words text-gray-800 dark:text-white duration-200 hover:text-blue-700"
+        >
+          The Impact of Technology on the Workplace: How Technology is Changing
+        </a>
+
+        <div class="flex">
+          <img
+            class="pt-10 w-10"
+            src="imges/post-03-author.03c9717a82701ca3f560.png"
+            alt="pfp2"
+          />
+          <a
+            href="#"
+            class="pt-10 pl-8 text-sm text-gray-400 hover:text-blue-700 block"
+          >
+            Elizabeth<br />Slavin
+          </a>
+          <h5 class="pt-10 pl-8 text-sm text-gray-400">
+            August 20, <br />
+            2022
+          </h5>
+        </div>
+        <!-- </div> -->
+      </div>
+
+      <div class="border border-gray-200 dark:border-[#242535] rounded-lg p-4 shadow-sm w-full">
+        <!-- <div> -->
+        <img
+          class="w-full pb-6"
+          src="imges/post-09.c639b61be1db708a2320.png"
+          alt="photo1"
+        />
+        <h6
+          class="bg-gray-100 dark:bg-[#1B1E35] w-20 p-1 rounded-md text-blue-800 text-sm ml-2 mt-2"
+        >
+          Technology
+        </h6>
+        <a
+          href="#"
+          class="pt-3 pl-3 font-semibold block max-w-full text-2xl break-words text-gray-800 duration-200 dark:text-white hover:text-blue-700"
+        >
+          The Impact of Technology on the Workplace: How Technology is Changing
+        </a>
+
+        <div class="flex">
+          <img class="pt-10 w-10" src="imges/download (3).png" alt="pfp2" />
+          <a
+            href="#"
+            class="pt-10 pl-8 text-sm text-gray-400 hover:text-blue-700 block"
+          >
+            Erin<br />Smith
+          </a>
+          <h5 class="pt-10 pl-8 text-sm text-gray-400">
+            August 20, <br />
+            2022
+          </h5>
+        </div>
+        <!-- </div> -->
+      </div>
+    </div>
+
+    <section class="container text-center pt-12">
+      <button
+        class="border border-gray-300 dark:border-[#242535] px-4 py-2 rounded-md text-gray-800 dark:text-gray-600 hover:text-blue-600 transition duration-300"
+      >
+        <a class="" href="#"> View All Post </a>
+      </button>
+    </section>
+
+    <section class="">
+      <div
+        class="bg-slate-200 dark:bg-[#242535] container max-w-[50%] mx-auto mt-30 flex justify-center rounded-lg mb-28"
+      >
+        <div class="text-center p-2">
+          <h6 class="text-sm text-gray-500 p-[1px]">Advertisement</h6>
+          <h6 class="text-lg font-semibold text-gray-600 p-[1px]">
+            You can place ads
+          </h6>
+          <h6 class="text-sm text-gray-500 p-[1px]">750x100</h6>
+        </div>
+      </div>
+    </section>
+    <footer class="bg-slate-100 dark:bg-[#141624] py-10">
+      <div
+        class="container mx-auto grid grid-cols-1 md:grid-cols-4 gap-10 px-4"
+      >
+        <div>
+          <h2 class="text-2xl dark:text-white font-bold mb-4">About</h2>
+          <p class="text-base text-gray-500">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
+            ad minim veniam
+          </p>
+          <h2 class="mt-4 text-lg dark:text-white font-semibold">
+            Email:<a href="mailto:info@jstemplate.net" class="text-gray-500 font-normal">
+              info@jstemplate.net</a>
+          </h2>
+          <h2 class="text-lg font-semibold dark:text-white">
+            Phone:<a href="tel:880123456789" class="text-gray-500 font-normal">880 123 456 789</a>
+          </h2>
+        </div>
+
+        <div>
+          <h3 class="text-lg dark:text-white font-semibold mb-4">Quick Links</h3>
+          <ul class="space-y-2 text-lg text-gray-700 dark:text-gray-400">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Archived</a></li>
+            <li><a href="#">Author</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-lg dark:text-white font-semibold mb-4">Category</h3>
+          <ul class="space-y-2 text-lg text-gray-700 dark:text-gray-400">
+            <li><a href="#">Life Style</a></li>
+            <li><a href="#">Technology</a></li>
+            <li><a href="#">Travel</a></li>
+            <li><a href="#">Business</a></li>
+            <li><a href="#">Economy</a></li>
+            <li><a href="#">Sports</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-lg dark:text-white font-semibold mb-4">Follow Us</h3>
+          <div class="flex space-x-4">
+            <a href="#"
+              ><i class="fab fa-facebook-f text-xl dark:text-white hover:text-blue-500"></i
+            ></a>
+            <a href="#"
+              ><i class="fab fa-twitter text-xl dark:text-white hover:text-blue-400"></i
+            ></a>
+            <a href="#"
+              ><i class="fab fa-instagram text-xl dark:text-white hover:text-pink-500"></i
+            ></a>
+            <a href="#"
+              ><i class="fab fa-linkedin text-xl dark:text-white hover:text-blue-300"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="container grid grid-cols-1 md:grid-cols-2 gap-10 px-4 mt-10 text-center text-gray-500 text-sm border-t border-gray-300 pt-5"
+      >
+        <div class="flex">
+          <img class="w-12 inline dark:hidden" src="imges/download (5).png" alt="Big Logo"/>
+          <img class="w-12 hiddin dark:inline" src="imges/download (9).png" alt="Big Logo"/>
+          <span class="pt-4"
+            >&copy; Eljoo's Template 2025. All Rights Reserved.</span
+          >
+        </div>
+        <div>
+          <ul class="flex justify-between gap-1 text-lg text-gray-700 dark:text-gray-400">
+            <li><a href="#"></a>Terms of Use</li>
+            <li>
+              <a href="#"></a>
+              Privacy Policy
+            </li>
+            <li><a href="#"></a> Cookie Policy</li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
